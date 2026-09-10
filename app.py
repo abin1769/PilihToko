@@ -411,10 +411,10 @@ def get_dijkstra_steps():
         traceback.print_exc() # Mencetak traceback lengkap
         return jsonify({"error": str(e)}), 500
 
-# --- Rute Baru untuk Halaman Info ---
-# @app.route('/info')
-# def about_app():
-#     return render_template('info.html', title="Tentang Aplikasi")
+--- Rute Baru untuk Halaman Info ---
+@app.route('/info')
+def about_app():
+    return render_template('info.html', title="Tentang Aplikasi")
 
 if __name__ == '__main__':
     port = int(os.environ.get('PORT', 5000))
